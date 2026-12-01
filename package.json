@@ -1,6 +1,10 @@
 {
   "name": "decky-claude",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TuxLux40/decky-claude.git"
+  },
   "description": "Start Claude Code remote sessions from Gaming Mode",
   "type": "module",
   "scripts": {
